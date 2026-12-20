@@ -1,4 +1,5 @@
 ---
+comments_key: 8-ich-habe-seit-10-monaten-keine-zeile-code-mehr-geschrieben
 title: "Ich habe seit 10 Monaten keine Zeile Code mehr geschrieben"
 published: true
 date: 2026-12-20
